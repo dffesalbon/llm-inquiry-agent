@@ -14,10 +14,10 @@ English.
 
 ### Features
 
--   Natural language → SQL query generation\
--   Safe SQL execution (read-only)\
--   Conversational response synthesis\
--   Dynamic schema awareness\
+-   Natural language → SQL query generation
+-   Safe SQL execution (read-only)
+-   Conversational response synthesis
+-   Dynamic schema awareness
 -   Modular workflow using LangGraph
 
 ------------------------------------------------------------------------
@@ -47,10 +47,10 @@ flowchart LR
 
 This system follows a **structured agentic pipeline**:
 
--   **Text-to-SQL Agent**\
+-   **Text-to-SQL Agent**
     Generates SQL queries from user input
 
--   **Tool Augmentation**\
+-   **Tool Augmentation**
     Uses:
 
     -   Database schema inspection
@@ -90,10 +90,10 @@ This system follows a **structured agentic pipeline**:
 
 ## Stack
 
--   **LLM**: LLaMA 3.2 (via Ollama)\
--   **Orchestration**: LangGraph\
--   **Framework**: LangChain\
--   **Database**: PostgreSQL\
+-   **LLM**: LLaMA 3.2 (via Ollama)
+-   **Orchestration**: LangGraph
+-   **Framework**: LangChain
+-   **Database**: PostgreSQL
 -   **ORM**: SQLAlchemy
 
 ------------------------------------------------------------------------
@@ -154,8 +154,8 @@ AI: Here are the accounts with balances above 10,000...
 
 This project can be described as:
 
--   Agentic LLM Workflow\
--   Tool-Augmented LLM System\
+-   Agentic LLM Workflow
+-   Tool-Augmented LLM System
 -   Text-to-SQL Application
 
 ------------------------------------------------------------------------
